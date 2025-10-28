@@ -5,6 +5,8 @@ import org.junit.jupiter.api.DisplayName;
 import org.junit.jupiter.params.ParameterizedTest;
 import org.junit.jupiter.params.provider.CsvSource;
 
+import com.dawan.atelier_implementation.interfaces.solution.Ma_Solution_nombre;
+
 import static org.junit.jupiter.api.Assertions.assertDoesNotThrow;
 import static org.junit.jupiter.api.Assertions.assertEquals;
 
@@ -12,8 +14,7 @@ class CalcInterTest {
     private CalcInter calculator = createCalculator();
 
     private CalcInter createCalculator() {
-        // TODO: Importez votre class qui implémente CalcInter et returnez la ici
-        throw new UnsupportedOperationException("Students must implement createCalculator() method");
+       return new  Ma_Solution_nombre() ;
     }
 
     @Test
